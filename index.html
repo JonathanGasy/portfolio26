@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jonathan Pierrot, monteur vidéo</title>
-<meta name="claude:search" content="Portfolio d'un monteur vidéo spécialisé dans les shorts verticaux (TikTok, Reels, YouTube Shorts) et la gestion de comptes réseaux sociaux. On y regarde une vingtaine de vidéos montées, filtrables par type (podcast, publicités, marques, interviews de rue, clipping), les services, la méthode, le parcours, les tarifs et les contacts. Mise en page blanche et noire avec un rouge vif, des écrans de téléphone et une timeline de montage.">
+<meta name="claude:search" content="Portfolio d'un monteur vidéo spécialisé dans les shorts verticaux (TikTok, Reels, YouTube Shorts) et la gestion de comptes réseaux sociaux. On y regarde une vingtaine de vidéos montées, filtrables par type (podcast, publicités, marques, interviews de rue, gaming, voyage, clipping), les services, la méthode, le parcours, les tarifs et les contacts. Mise en page blanche et noire avec un rouge vif, des écrans de téléphone et une timeline de montage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -75,13 +75,13 @@ nav .links a:hover{opacity:1;text-decoration:underline}
   <div class="head">
     <h1>Des shorts qui retiennent dès la <span class="pill">1re</span> seconde</h1>
     <div>
-      <p class="lead">Monteur vidéo spécialisé en formats verticaux : podcasts, face caméra, publicités, interviews de rue, contenus de marque et vidéos 100 % IA pour TikTok, Reels et YouTube Shorts. Je monte, je titre, je sous-titre et je gère vos comptes.</p>
+      <p class="lead">Monteur vidéo spécialisé en formats verticaux : podcasts, face caméra, publicités, interviews de rue, contenus de marque, gaming et vidéos IA pour TikTok, Reels et YouTube Shorts. Je monte, je titre, je sous-titre et je gère vos comptes.</p>
       <div class="cta"><a class="btn r" href="#contact">Me contacter</a><a class="btn" href="#travaux">Voir les vidéos</a></div>
     </div>
   </div>
   <div class="stage">
     <div class="phones">
-      <div class="ph"><video src="h4.mp4" poster="hp4.jpg" autoplay muted loop playsinline aria-label="Extrait : publicité Kally Kurls en pharmacie"></video></div>
+      <div class="ph"><video src="h5.mp4" poster="hp5.jpg" autoplay muted loop playsinline aria-label="Extrait : short gaming Minecraft"></video></div>
       <div class="ph"><video src="h2.mp4" poster="hp2.jpg" autoplay muted loop playsinline aria-label="Extrait : interview de rue, A Life From Scratch"></video></div>
       <div class="ph"><video src="h3.mp4" poster="hp3.jpg" autoplay muted loop playsinline aria-label="Extrait : interview de rue"></video></div>
     </div>
@@ -106,7 +106,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
 .card{display:grid;gap:10px;align-content:start}
 .card[hidden]{display:none}
-.card video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#222;display:block;object-fit:cover}
+.card video{width:100%;aspect-ratio:9/16;border-radius:18px;background:#000;display:block;object-fit:contain}
 .card .cl{font-size:13px;color:#ff8a8f;font-weight:600}
 .card h3{font-size:18px;font-weight:800}
 .card p{color:#a9a8ae;font-size:14px}
@@ -120,7 +120,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
 @media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.caro{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band work" id="travaux"><div class="wrap">
-  <div class="top"><h2>Travaux récents</h2><p>Une sélection de 20 vidéos livrées pour 9 clients en 2026. Lancez une vidéo pour l'écouter avec le son.</p></div>
+  <div class="top"><h2>Travaux récents</h2><p>Une sélection de vidéos livrées pour une dizaine de clients en 2026. Lancez une vidéo pour l'écouter avec le son.</p></div>
   <div class="filt" role="group" aria-label="Filtrer les travaux" id="filt"></div>
   <div class="grid" id="grid"></div>
   <div class="caro">
@@ -205,7 +205,7 @@ nav .links a:hover{opacity:1;text-decoration:underline}
     <h2>Pourquoi me confier vos vidéos</h2>
     <p style="margin-top:22px;color:var(--soft)">J'ai géré des chantiers et des équipes avant de monter des vidéos : je livre à l'heure, je suis rigoureux sur chaque détail et j'applique un retour une fois pour toutes.</p>
     <h3>Ils m'ont confié leurs vidéos</h3>
-    <div class="chips"><span>Ossam Nomad, Pulsia Extreme Expedition</span><span>Nathan Vaevin</span><span>Jim</span><span>Agence Hamtada</span><span>Micka</span><span>Kally Kurls</span><span>Maison Tahri</span><span>Créateur e-commerce</span></div>
+    <div class="chips"><span>Ossam Nomad, Pulsia Extreme Expedition</span><span>Nathan Vaevin</span><span>Jim</span><span>Agence Hamtada</span><span>Micka</span><span>Kally Kurls</span><span>Maison Tahri</span><span>Charles (gaming)</span><span>Créateur e-commerce</span></div>
     <h3>Outils</h3>
     <div class="chips"><span>CapCut</span><span>Adobe Photoshop</span><span>Claude</span><span>Higgsfield</span><span>Gemini (images)</span></div>
     <h3>Langues</h3>
@@ -275,10 +275,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     ['podcast','Micka','As-tu encore besoin d\'argent ?','w2','p2','34 s',['Podcast','Sous-titres']],
     ['podcast','Sales Arena','Une Rolex… ou du wi-fi ?','w3','p3','36 s',['Podcast B2B','Titre + mots-clés']],
     ['podcast','Sales Arena','Le cold call est mort ?','w4','p4','41 s',['Podcast B2B','Cold open']],
-    ['pub','Kally Kurls','Kally Kurls entre en pharmacie à Genève','w18','p18','29 s',['Pub locale','Tournage en magasin']],
     ['pub','Kally Kurls','Ta sœur a les cheveux bouclés ?','w10','p10','35 s',['Meta Ads','Noël']],
     ['pub','Maison Tahri','On n\'est pas les couvreurs les moins chers','w15','p15','21 s',['Pub locale','Drone']],
-    ['ia','Maison Tahri','Votre couvreur de confiance','w16','p16','21 s',['Vidéo 100 % IA','Pub','4K']],
     ['marque','CMA CGM','Objectif champions du monde','w8','p8','23 s',['Sport','Rythme']],
     ['marque','Les Pégases','Meilleur jeu mobile : une vraie surprise','w5','p5','26 s',['Événement','Jeu vidéo']],
     ['marque','Les Pégases','Clair Obscur sacré ultime','w6','p6','24 s',['Événement','Jeu vidéo']],
@@ -286,9 +284,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     ['interview','Nathan Vaevin','The greatest mountain','w13','p13','1 min 12',['Anglais','Interview de rue']],
     ['interview','Nathan Vaevin','What makes us human when AI comes?','w14','p14','1 min 02',['Anglais','Interview de rue']],
     ['interview','Nathan Vaevin','A life from scratch','w17','p17','1 min 21',['Anglais','Interview de rue']],
+    ['gaming','Charles','Bienvenue à la Réunion','w19','p19','53 s',['Minecraft','Titres']],
+    ['gaming','Charles','La planque','w20','p20','24 s',['Minecraft','Humour']],
+    ['gaming','Charles','Les fleurs','w21','p21','15 s',['Minecraft','Rythme']],
+    ['gaming','Charles','Épisode 4 : TP + kill = guerre','w22','p22','26 s',['Minecraft','Série']],
+    ['gaming','Charles','Vidéo YouTube longue (extrait)','w23','p23','2 min sur 11 min 44',['Format long','16:9']],
+    ['voyage','Voyage nomade','Bateau, mer et liberté','w24','p24','11 s',['Voyage','Edit musical']],
+    ['voyage','Voyage nomade','POV : ma réalité de nomade','w25','p25','17 s',['Voyage','Texte animé']],
     ['clip','Zakaria','Mode brésilien activé','w11','p11','26 s',['Clipping','Titres animés']]
   ];
-  const C=[['all','Tout'],['podcast','Podcast et face caméra'],['pub','Publicités'],['marque','Marques et événements'],['interview','Interviews de rue'],['ia','Vidéo IA'],['clip','Clipping']];
+  const C=[['all','Tout'],['podcast','Podcast et face caméra'],['pub','Publicités'],['marque','Marques et événements'],['interview','Interviews de rue'],['gaming','Gaming'],['voyage','Voyage'],['clip','Clipping']];
   const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const grid=document.getElementById('grid'), filt=document.getElementById('filt');
   grid.innerHTML=W.map(w=>`<article class="card" data-c="${w[0]}"><video src="${w[3]}.mp4" poster="${w[4]}.jpg" controls preload="none" playsinline></video><span class="cl">${esc(w[1])}</span><h3>${esc(w[2])}</h3><div class="tags"><span>${esc(w[5])}</span>${w[6].map(t=>`<span>${esc(t)}</span>`).join('')}</div></article>`).join('');
